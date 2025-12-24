@@ -1,0 +1,14 @@
+@font-face {
+  font-family: LemonMilk;
+  src: url(LemonMilkLight-owxMq.otf);
+}
+
+p {
+  margin: 0;
+  font-family: LemonMilk;
+  font-size: 50px;
+}
+
+.h-1 {
+  margin-bottom: 8px;
+}
